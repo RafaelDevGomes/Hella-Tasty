@@ -199,6 +199,11 @@ button {
   align-items: flex-start;
   gap: 24px;
   margin-left: 10px;
+  margin-bottom: 5%;
+}
+
+.espaco-botao {
+  margin-bottom: 2%;
 }
 
 /* Notificações */
@@ -297,4 +302,10 @@ body.dark-mode footer {
 footer {
   margin-top: auto;
   width: 100%;
+}
+
+.info {
+  font-size: 18px;
+  margin-top: 2%;
+  color: #ffffff;
 }

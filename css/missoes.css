@@ -70,6 +70,13 @@ footer {
   width: 90%;
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.missao .card-text {
+  flex: 1;
+  min-width: 0;
 }
 
 .titulo-missao {
@@ -84,6 +91,7 @@ footer {
 .card {
   width: 80%;
   margin-bottom: 5%;
+  background-color: #FFE0A3;
 }
 
 body {
@@ -111,7 +119,6 @@ body {
 }
 
 .card:hover {
-  padding: 10px;
   transition: 0.5s;
 }
 
@@ -174,4 +181,76 @@ body.dark-mode #sidebarLateral h3 {
 body.dark-mode footer {
   background-color: #0b0b0b;
   color: #f1f1f1;
+}
+
+.ver-receita {
+  background-color: #FF4C1F;
+  width: 90px;
+  min-width: 90px;
+  height: 40px;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50px;
+  color: #000000;
+  font-size: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.recompensa {
+  display: flex;
+  align-self: center;
+  font-size: 20px;
+}
+
+.card-text {
+  font-size: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .bloco-missao {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .bloco-missao .card {
+    width: 100%;
+  }
+
+  .titulo-missao {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .missao {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .missao .card-text {
+    font-size: 14px;
+  }
+
+  .ver-receita {
+    width: 90px;
+    min-width: 90px;
+    height: 40px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    transition: 0.3s ease;
+  }
+}
+
+.ver-receita:hover {
+  background-color: #d93612;
+  color: #ffffff;
+  transform: scale(1.08);
+  transition: 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
 }

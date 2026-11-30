@@ -77,11 +77,21 @@
 
   <main>
     <div class="container-fluid">
-      <div class="configs">
+      
         <div class="opcoes">
-          <button type="button">Mudar nome</button>
-          <button type="button">Mudar email</button>
-          <button type="button">Mudar senha</button>
+          <div class="espaco-botao">
+          <button type="button" class="button">Mudar nome</button>
+          <p class="info">Todos os usários vão poder ver o nome que você colocar. Tenha cuidado para não inserir dados pessoais.</p>
+          </div>
+          <div class="espaco-botao">
+          <button type="button" class="button">Mudar email</button>
+          <p class="info">Certifique-se de manter seu email atualizado. Sem ele, alterações de senha ou recuperações de conta não são possíveis.</p>
+          </div>
+          <div class="espaco-botao">
+          <button type="button" class="button">Mudar senha</button>
+          <p class="info">Você pode atualizar sua senha atual aqui. Senha tem que ter no mínimo 6 caractéres.
+            Mudar a senha irá te desconectar de todas as sessões atualmente registradas com esta conta</p>
+          </div>
         </div>
 
         <div class="notificacoes">
@@ -92,8 +102,9 @@
 
         <div class="excluir">
           <button type="button">Excluir conta</button>
+          <p class="info">AVISO: Essa ação é irreversível e não pode ser desfeita.</p>
         </div>
-      </div>
+      
     </div>
   </main>
 
