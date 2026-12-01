@@ -132,7 +132,7 @@ footer {
 }
 
 .card-body {
-  background-color: rgb(255, 53, 53);
+  background-color: #FFE0A3;
 }
 
 .card {
@@ -152,7 +152,7 @@ footer {
   --bs-card-cap-color: ;
   --bs-card-height: ;
   --bs-card-color: ;
-  --bs-card-bg: rgb(255, 53, 53);
+  --bs-card-bg: #FFE0A3;
   --bs-card-img-overlay-padding: 1rem;
   --bs-card-group-margin: 0.75rem;
   position: relative;

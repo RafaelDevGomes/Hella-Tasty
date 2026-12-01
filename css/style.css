@@ -154,6 +154,12 @@ footer {
   font-size: large;
 }
 
+.banner-site {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
 /* --- MODO ESCURO --- */
 body.dark-mode {
   background-image: none;
